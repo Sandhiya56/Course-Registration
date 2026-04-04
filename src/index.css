@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 33% 98%;
+    --foreground: 20 10% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 20 10% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 10% 15%;
+
+    --primary: 18 80% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 40 20% 90%;
+    --secondary-foreground: 18 80% 25%;
+
+    --muted: 40 10% 90%;
+    --muted-foreground: 20 10% 45%;
+
+    --accent: 18 40% 90%;
+    --accent-foreground: 18 80% 30%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 15% 85%;
+    --input: 40 15% 85%;
+    --ring: 18 80% 45%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 40 33% 96%;
+    --sidebar-foreground: 20 10% 25%;
+    --sidebar-primary: 18 80% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 40 20% 90%;
+    --sidebar-accent-foreground: 20 10% 15%;
+    --sidebar-border: 40 15% 85%;
+    --sidebar-ring: 18 80% 45%;
+  }
+
+  .dark {
+    --background: 20 10% 10%;
+    --foreground: 40 33% 98%;
+
+    --card: 20 10% 12%;
+    --card-foreground: 40 33% 98%;
+
+    --popover: 20 10% 12%;
+    --popover-foreground: 40 33% 98%;
+
+    --primary: 18 80% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 20 10% 18%;
+    --secondary-foreground: 40 33% 98%;
+
+    --muted: 20 10% 18%;
+    --muted-foreground: 20 10% 60%;
+
+    --accent: 18 40% 20%;
+    --accent-foreground: 40 33% 98%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 20 10% 20%;
+    --input: 20 10% 20%;
+    --ring: 18 80% 55%;
+
+    --sidebar-background: 20 10% 10%;
+    --sidebar-foreground: 40 33% 80%;
+    --sidebar-primary: 18 80% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 20 10% 15%;
+    --sidebar-accent-foreground: 40 33% 98%;
+    --sidebar-border: 20 10% 20%;
+    --sidebar-ring: 18 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20 selection:text-primary;
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 backdrop-blur-lg border border-white/40 shadow-sm dark:bg-black/40 dark:border-white/10;
+  }
+  
+  .text-balance {
+    text-wrap: balance;
+  }
+}
